@@ -1,11 +1,38 @@
 const dishes = [
-  { id: 1, name: 'Fried Avocado Tacos', description: 'Panco fried avocado, Mayo, panco fried avocado...', type: 'VEG' as const, mealType: 'Starter', category: { image: 'https://via.placeholder.com/100' } },
-  { id: 2, name: 'Paneer Tikka', description: 'Grilled paneer with spices.', type: 'VEG' as const, mealType: 'Starter', category: { image: 'https://via.placeholder.com/100' } },
-  { id: 3, name: 'Tandoori Chicken', description: 'North Indian Tandoori Chicken is a dish made from chicken marinated...', type: 'NON-VEG' as const, mealType: 'Main Course', category: { image: 'https://via.placeholder.com/100' } },
-  { id: 4, name: 'Dal Makhani', description: 'Dal makhani is an Indian dish originating...', type: 'VEG' as const, mealType: 'Main Course', category: { image: 'https://via.placeholder.com/100' } },
-  { id: 5, name: 'Cabbage Curry', description: 'Cabbage prepared with spices...', type: 'VEG' as const, mealType: 'Main Course', category: { image: 'https://via.placeholder.com/100' } },
-  { id: 6, name: 'Gulab Jamun', description: 'Sweet milk-based dessert.', type: 'VEG' as const, mealType: 'Dessert', category: { image: 'https://via.placeholder.com/100' } },
-  { id: 7, name: 'Raita', description: 'Yogurt side dish with spices.', type: 'VEG' as const, mealType: 'Sides', category: { image: 'https://via.placeholder.com/100' } },
+  // ------- Starters (7) -------
+{ id: 1, name: 'Paneer Tikka', description: 'Char-grilled cottage cheese with spices.', type: 'VEG' as const, mealType: 'Starter', category: { image: 'https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/north_indian.png' } },
+{ id: 2, name: 'Chicken Tikka', description: 'Juicy chicken marinated in tandoori spices.', type: 'NON-VEG' as const, mealType: 'Starter', category: { image: 'https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/north_indian.png' } },
+{ id: 3, name: 'Hara Bhara Kabab', description: 'Spinach and pea cutlets shallow fried.', type: 'VEG' as const, mealType: 'Starter', category: { image: 'https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/north_indian.png' } },
+{ id: 4, name: 'Mutton Seekh Kabab', description: 'Minced lamb skewers grilled to perfection.', type: 'NON-VEG' as const, mealType: 'Starter', category: { image: 'https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/north_indian.png' } },
+{ id: 5, name: 'Veg Spring Roll', description: 'Crispy rolls stuffed with vegetables.', type: 'VEG' as const, mealType: 'Starter', category: { image: 'https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/north_indian.png' } },
+{ id: 6, name: 'Fish Amritsari', description: 'Crisp fried fish with tangy spices.', type: 'NON-VEG' as const, mealType: 'Starter', category: { image: 'https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/north_indian.png' } },
+{ id: 7, name: 'Dahi Ke Kabab', description: 'Hung curd patties flavored with spices.', type: 'VEG' as const, mealType: 'Starter', category: { image: 'https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/north_indian.png' } },
+
+// ------- Main Course (10) -------
+{ id: 8, name: 'Paneer Butter Masala', description: 'Cottage cheese in buttery tomato gravy.', type: 'VEG' as const, mealType: 'Main Course', category: { image: 'https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/north_indian.png' } },
+{ id: 9, name: 'Butter Chicken', description: 'Chicken simmered in creamy tomato gravy.', type: 'NON-VEG' as const, mealType: 'Main Course', category: { image: 'https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/north_indian.png' } },
+{ id: 10, name: 'Dal Makhani', description: 'Black lentils slow-cooked with cream.', type: 'VEG' as const, mealType: 'Main Course', category: { image: 'https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/north_indian.png' } },
+{ id: 11, name: 'Rogan Josh', description: 'Tender lamb curry from Kashmir.', type: 'NON-VEG' as const, mealType: 'Main Course', category: { image: 'https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/north_indian.png' } },
+{ id: 12, name: 'Chole Bhature', description: 'Chickpea curry served with fried bread.', type: 'VEG' as const, mealType: 'Main Course', category: { image: 'https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/north_indian.png' } },
+{ id: 13, name: 'Mutton Curry', description: 'Spicy and flavorful goat curry.', type: 'NON-VEG' as const, mealType: 'Main Course', category: { image: 'https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/north_indian.png' } },
+{ id: 14, name: 'Veg Biryani', description: 'Fragrant basmati rice cooked with vegetables.', type: 'VEG' as const, mealType: 'Main Course', category: { image: 'https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/north_indian.png' } },
+{ id: 15, name: 'Chicken Biryani', description: 'Aromatic basmati rice with marinated chicken.', type: 'NON-VEG' as const, mealType: 'Main Course', category: { image: 'https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/north_indian.png' } },
+{ id: 16, name: 'Palak Paneer', description: 'Spinach gravy with cottage cheese cubes.', type: 'VEG' as const, mealType: 'Main Course', category: { image: 'https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/north_indian.png' } },
+{ id: 17, name: 'Egg Curry', description: 'Boiled eggs simmered in spiced gravy.', type: 'NON-VEG' as const, mealType: 'Main Course', category: { image: 'https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/north_indian.png' } },
+
+// ------- Desserts (5) -------
+{ id: 18, name: 'Gulab Jamun', description: 'Milk-solid dumplings soaked in syrup.', type: 'VEG' as const, mealType: 'Dessert', category: { image: 'https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/north_indian.png' } },
+{ id: 19, name: 'Rasgulla', description: 'Cottage cheese balls in sugar syrup.', type: 'VEG' as const, mealType: 'Dessert', category: { image: 'https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/north_indian.png' } },
+{ id: 20, name: 'Chicken Phirni', description: 'Rice pudding infused with chicken (Awadhi style).', type: 'NON-VEG' as const, mealType: 'Dessert', category: { image: 'https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/north_indian.png' } },
+{ id: 21, name: 'Kheer', description: 'Rice pudding with saffron and dry fruits.', type: 'VEG' as const, mealType: 'Dessert', category: { image: 'https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/north_indian.png' } },
+{ id: 22, name: 'Ice Cream Falooda', description: 'Ice cream served with vermicelli and syrup.', type: 'VEG' as const, mealType: 'Dessert', category: { image: 'https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/north_indian.png' } },
+
+// ------- Sides (5) -------
+{ id: 23, name: 'Jeera Rice', description: 'Basmati rice tempered with cumin seeds.', type: 'VEG' as const, mealType: 'Sides', category: { image: 'https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/north_indian.png' } },
+{ id: 24, name: 'Boiled Egg Masala', description: 'Spiced boiled eggs served as a side dish.', type: 'NON-VEG' as const, mealType: 'Sides', category: { image: 'https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/north_indian.png' } },
+{ id: 25, name: 'Tandoori Roti', description: 'Whole wheat bread cooked in tandoor.', type: 'VEG' as const, mealType: 'Sides', category: { image: 'https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/north_indian.png' } },
+{ id: 26, name: 'Green Salad', description: 'Fresh salad with cucumber, tomato, onion.', type: 'VEG' as const, mealType: 'Sides', category: { image: 'https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/north_indian.png' } },
+{ id: 27, name: 'Fish Fry (Side)', description: 'Crispy shallow-fried fish fillet.', type: 'NON-VEG' as const, mealType: 'Sides', category: { image: 'https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/north_indian.png' } },
 ];
 
 const ingredients: Record<number, { name: string; quantity: string }[]> = {
