@@ -1,11 +1,11 @@
 import React from 'react';
 import { View, Text, Image, FlatList, StyleSheet } from 'react-native';
-import { useLocalSearchParams } from 'expo-router'; // Correct import from expo-router
+import { useLocalSearchParams } from 'expo-router'; 
 import dishes, { ingredients } from './mockData';
 
 export default function IngredientScreen() {
   const { dishId } = useLocalSearchParams<{ dishId: string }>();
-  const dish = dishes.find((d) => d.id === Number(dishId)) || dishes[0]; // Fallback to first dish if not found
+  const dish = dishes.find((d) => d.id === Number(dishId)) || dishes[0]; 
   const dishIngredients = ingredients[dish.id] || [];
 
   return (
