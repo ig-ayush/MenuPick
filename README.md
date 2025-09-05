@@ -44,7 +44,4 @@ The app allows users to browse, search, filter, and manage dish selections with 
 
 ## 👨‍💻 Developer
 
-**Ayush Acharya**  
-Aspiring Full-Stack Developer
-
-🔗 [Portfolio](https://ayushacharya.vercel.app/)
+**Ayush Acharya**   |  Aspiring Full-Stack Developer  |  🔗 [PORTFOLIO](https://ayushacharya.vercel.app/)
