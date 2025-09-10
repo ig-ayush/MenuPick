@@ -92,9 +92,9 @@ export default function DishListScreen() {
 
 const styles = StyleSheet.create({
   container: { flex: 1, padding: 10, backgroundColor: '#fff' },
-  searchInput: { borderWidth: 1, borderColor: '#ddd', padding: 20, borderRadius: 5, marginBottom: 20, marginRight: 40, marginLeft: 40, fontSize:18, fontWeight: "bold", borderTopEndRadius:10 },
+  searchInput: { borderWidth: 2, borderColor: '#ddd', padding: 20, borderRadius: 20, marginBottom: 20, marginRight: 15, marginLeft: 15, fontSize:18, fontWeight: "bold", borderTopEndRadius:10 },
   tabs: { flexDirection: 'row', justifyContent: 'space-around', marginBottom: 10 },
-  tab: { padding: 10, borderRadius: 10, borderWidth: .5 },
+  tab: { padding: 15, borderRadius: 10, borderWidth: .5, fontWeight: "bold", fontSize: 10 },
   selectedTab: { backgroundColor: '#FF8C00' },
   tabText: { color: '#000' },
   selectedTabText: { color: '#fff' },

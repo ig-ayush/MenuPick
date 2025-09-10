@@ -25,7 +25,7 @@ const DishCard: React.FC<DishCardProps> = ({ dish, isSelected, onToggleSelect, o
       </View>
       <View style={styles.info}>
         <Text style={styles.name}>{dish.name}</Text>
-        <Text style={styles.description}>{dish.description.slice(0, 50)}... Read more</Text>
+        <Text style={styles.description}>{dish.description.slice(0, 50)} <Text style={styles.readmore}>... Read more</Text></Text>
         <TouchableOpacity onPress={onViewIngredients}>
           <Text style={styles.ingredientButton}>Ingredient</Text>
         </TouchableOpacity>
@@ -47,12 +47,13 @@ const styles = StyleSheet.create({
   image: { width: 150, height: 150, borderRadius: 10, },
   info: { flex: 1, marginLeft: 10 },
   name: { fontWeight: 'bold', fontSize: 23, paddingBottom: 10 },
-  description: { color: '#666', fontSize: 17 },
+  description: { color: '#716d6dff', fontSize: 15 },
   ingredientButton: { color: '#FF8C00' , fontSize: 20, fontWeight: "bold", paddingTop: 10},
   buttonCon: {flex: 1, flexDirection: "column", alignItems: "center"},
   addButton: { backgroundColor: '#4CAF50', padding: 10, borderRadius: 5, width: 100},
   removeButton: { backgroundColor: '#FF8C00' },
   addText: { color: '#fff', textAlign: "center" , fontSize: 18},
+  readmore: {fontWeight: 800, fontSize: 18}
 });
 
 export default DishCard;
